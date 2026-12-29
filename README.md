@@ -4,7 +4,7 @@
 
 **Jader Jackson — Full Stack Developer | Software Engineering**
 
-[LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [GitHub](https://github.com/nordesteiasolucoes)
+[LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [GitHub](https://github.com/nordesteiasolucoes) · [Full engineering portfolio](https://github.com/nordesteiasolucoes/nordesteiasolucoes/tree/main/portfolio)
 
 Fortaleza, Brazil · Open to remote software engineering opportunities
 
