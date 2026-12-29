@@ -2,7 +2,11 @@
 
 **Sistema de Acompanhamento Psicologico**
 
-**Jader Jackson — Desenvolvedor Full Stack**
+**Jader Jackson — Desenvolvedor Full Stack | Engenharia de Software**
+
+[LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [GitHub](https://github.com/nordesteiasolucoes)
+
+Fortaleza/CE · Disponível para oportunidades remotas
 
 [English version](README.md)
 
