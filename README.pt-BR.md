@@ -4,7 +4,7 @@
 
 **Jader Jackson — Desenvolvedor Full Stack | Engenharia de Software**
 
-[LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [GitHub](https://github.com/nordesteiasolucoes)
+[LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [GitHub](https://github.com/nordesteiasolucoes) · [Portfólio completo de engenharia](https://github.com/nordesteiasolucoes/nordesteiasolucoes/tree/main/portfolio)
 
 Fortaleza/CE · Disponível para oportunidades remotas
 
