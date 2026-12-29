@@ -2,7 +2,11 @@
 
 **Psychological Care Management System**
 
-**Jader Jackson — Full Stack Developer**
+**Jader Jackson — Full Stack Developer | Software Engineering**
+
+[LinkedIn](https://www.linkedin.com/in/jader-jackson/) · [GitHub](https://github.com/nordesteiasolucoes)
+
+Fortaleza, Brazil · Open to remote software engineering opportunities
 
 [Versao em Portugues](README.pt-BR.md)
 
